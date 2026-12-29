@@ -1,6 +1,6 @@
 Scan the code locally. Fast and Free. 
 
-Website: [https://signal-drifts.github.io/YoFile/suite.html?app=agentscan](https://signal-drifts.github.io/YoFile/suite.html?app=agentscan)
+Website: [https://projects.aisignaldrift.com/agentscanplus/](https://projects.aisignaldrift.com/agentscanplus/)
 
 Current release: **v0.1.0**
 
